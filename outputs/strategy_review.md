@@ -1,28 +1,28 @@
-**FPL audit — serious findings remain unresolved; no current GW11 action is validated.**
+**FPL audit — serious issues remain unresolved; no current GW13 action is validated.**
 
-**Review time:** 2026-11-17 08:00:09.837295 UTC.  
-**Newest reviewed decision:** 2026-11-06 17:08:55.290995 UTC, dry run. Latest production-send record: 16:30:01.176593 UTC that day.  
-**Evidence scope:** supplied source/configuration/tests, truncated decision log, squad reconciliation, eight settled forecasts through GW9, saved outputs and previous audit; live searches and opened supporting pages. **Tests were reviewed as text and have NOT been run.** No commands, application API calls, edits or messages were made.
+**Review time:** 2026-12-01 16:13:34.867243 UTC.  
+**Newest reviewed decision:** 2026-11-06 17:08:55.290995 UTC, dry run. Latest supplied production send: 16:30:01.176593 UTC that day.  
+**Scope:** supplied code/tests/configuration, truncated decision log, squad file, saved plans, eight settlements through GW9, previous audit, and opened official web pages. **Tests were reviewed as text and have NOT been run.** No commands, application APIs, edits or messages were used.
 
-There is no newer decision or settlement than the previous report. Reassessment remains warranted because ownership, forecast provenance, delivery and chip-calendar issues are unresolved.
+Reassessment is warranted: today’s deadline is approaching, evidence remains stale, and serious findings from the previous report remain unresolved.
 
 **Findings and proposed improvements**
 
-- **High severity · High confidence — ownership must be reconciled before advice.** The GW10 production recommendation selected `transfer:391:115` while retaining Calafiori. The subsequent 17:05 reconciliation records De Cuyper already owned, Calafiori absent and Gvardiol retained. This establishes a material input mismatch, not that the user followed either recommendation. Before the next production decision, verify ownership, purchase/selling prices, bank, remaining transfers and chip usage. Preserve `element_id` and confirmation time through `load_squad`; both currently disappear during loading.
+- **High severity · High confidence — production status needs verification.** The scheduler’s last supplied check is 19 November, pointing to 21 November. No GW11–13 decisions or deliveries are supplied. Official guidance confirms **GW13 closes today at 18:30 UTC**, implying the configured Python review time is **16:30 UTC**. The operator should inspect the existing runner’s timer/status/logs and refresh the evidence packet. Missing records establish an evidence gap, not confirmed missed delivery. Python remains the sole production runner. [Official deadlines](https://www.premierleague.com/en/news/4770845/three-gameweeks-in-10-days-six-tips-for-navigating-busy-spell-in-fpl)
 
-- **High severity · High confidence — dry runs overwrite delivered forecast provenance.** The 17:08 dry run replaced the GW10 forecast and saved route with `transfer:175:112`. It neither sent Telegram nor proves Van Hecke was bought. Store immutable decision/forecast versions with delivery type, input fingerprint and model version; retain separate delivered and experimental records.
+- **High severity · High confidence — ownership and finances are stale.** The GW10 production recommendation bought De Cuyper while retaining Calafiori; the subsequent squad reconciliation already owned De Cuyper, omitted Calafiori and retained Gvardiol. Neither recommendation proves user execution. Before fresh advice, reconcile player IDs, purchase/selling prices, bank, remaining free transfers and chip history. Preserve `element_id` and `last_confirmed_at` through loading; both currently disappear.
 
-- **High severity · High confidence — Wildcard calendar defect persists.** In `_build_chip_targets`, rejecting a Free Hit opportunity executes `continue`, also skipping that week’s Wildcard assessment. This explains an unassigned Wildcard despite substantial calculated uplift. Separate the branches and add regression coverage. Include the detailed Wildcard comparison artifacts in audit packets.
+- **High severity · High confidence — experimental runs overwrite forecast provenance.** The later GW10 dry run replaced the forecast and saved route with `transfer:175:112`, although Telegram carried `transfer:391:115`. Store immutable versions linked to input snapshots, model/code version and delivery status; distinguish delivered advice from experiments.
 
-- **High severity · Medium confidence — previously reported duplicate remains unresolved.** The previous report describes two successful `gw9:120m` records; this truncated tail contains only one, preventing independent confirmation. It contains one GW10 send followed by a dry run, not duplicate delivery. Obtain complete invocation/state records and delivery receipts; review crash-after-send recovery. No Telegram failure appears in the retained tail. Codex errors are research failures.
+- **High severity · High confidence — Wildcard calendar omission persists.** In `_build_chip_targets`, a rejected Free Hit opportunity executes `continue`, skipping the same week’s Wildcard assessment. Separate those branches and add regression coverage. Include the detailed Wildcard comparison artifacts in future audit packets.
 
-- **Medium severity · High confidence — research verification remains inadequate.** The delivered review has no verified sources and `insufficient_evidence`; the latest dry run reports research failure. The standalone review references a different shortlist. Bind reviews to their exact packet and inspect web-event parsing. `ai_used: true` does not establish successful evidence verification.
+- **Medium severity · High confidence — strengthen final validation and research binding.** Independently enforce aggregate transfer count/hits, captain eligibility and confirmed chip restrictions. Immediate transfer objects currently carry zero hits; future captain selection bypasses `_captains` eligibility filters. Bind research to its exact packet: the standalone review references the earlier shortlist, has no verified sources, and the latest dry run reports research failure.
 
-**Immediate shortlist, finances and lineup**
+**Immediate shortlist, budget and lineup**
 
-All supplied immediate options belong to **expired GW10**. No current GW11 shortlist exists, so no immediate transfer or chip selection is proposed.
+Every supplied immediate ID belongs to **expired GW10**. No current transfer or chip selection is proposed.
 
-Historical arithmetic using the reconciled £1.1m bank:
+Historical arithmetic using the recorded £1.1m bank and one free transfer:
 
 | Expired option ID | Sale → purchase | Bank after |
 |---|---:|---:|
@@ -33,17 +33,13 @@ Historical arithmetic using the reconciled £1.1m bank:
 | `transfer:497:109` | £4.0m → £4.6m | £0.5m |
 | `transfer:94:68` | £6.2m → £6.6m | £0.7m |
 
-Each single move consumed the recorded one free transfer with zero hit. These are historical prices and allowances. Current values and intervening user actions are unknown.
+Each single move used one recorded free transfer with zero hit. Selling-price code correctly applies rounded-down half appreciation. Official rules permit five saved transfers and charge four points per additional transfer. Current allowances and prices remain unknown. [Official rules](https://www.premierleague.com/en/news/4661029)
 
-Selling-price code correctly rounds down half of appreciation. Final validation should independently enforce remaining transfers and aggregate hits: immediate transfer objects currently carry zero hits, while the planner calculates excess-transfer costs separately. Official rules allow five banked transfers and charge four points per additional transfer. [Official rules](https://www.premierleague.com/en/news/4661029)
-
-The hypothetical XI is a legal 4-4-2, with distinct starting captain Haaland and vice-captain Gabriel. Bench: Ajayi, Kusi-Asare, Hughes; reserve goalkeeper Dubravka. Recorded validation covers squad quotas, uniqueness, affordability and three-per-club limits; complete resolved club/price snapshots are absent, limiting independent verification.
+The historical XI forms a legal **4-4-2**, with distinct starting captain Haaland and vice-captain Gabriel. Bench: Ajayi, Kusi-Asare, Hughes; reserve goalkeeper Dubravka. Recorded validation covers quotas, uniqueness and three-per-club limits, but the complete resolved club/price snapshot is absent.
 
 **Forecasts, minutes and rolling continuity**
 
-The latest six settled forecast XIs reconcile as follows:
-
-| GW | Forecast | Stored outcome |
+| Settled GW | Forecast XI | Stored outcome |
 |---:|---:|---:|
 | 4 | 77.30 | 57 |
 | 5 | 75.26 | 38 |
@@ -52,34 +48,35 @@ The latest six settled forecast XIs reconcile as follows:
 | 8 | 70.31 | 48 |
 | 9 | 67.59 | 41 |
 
-Averages: **2.62 player-points MAE, 13.1 minutes MAE and +23.62 forecast-XI bias**. These are stored outcomes for forecast lineups, not confirmed user scores. GW10 remains unsettled in the packet.
+The latest six settlements average **2.62 player-points MAE, 13.1 minutes MAE and +23.62 forecast-XI bias**. These are stored forecast-lineup outcomes, not confirmed user scores. GW10–12 settlements are missing.
 
-**Medium severity · High confidence:** six settled weeks justify calibration investigation after provenance/model-version checks; they do not establish replacement coefficients. Report starters, reserves and candidates separately. The current “starter hit rate” includes qualifying candidates; settlement omits automatic substitutions and captain fallback.
+**Medium severity · High confidence:** six weeks justify calibration investigation after provenance/model-version checks, not automatic coefficient changes. Separate starters, reserves and candidates; the current “starter hit rate” includes qualifying candidates. Settlement also omits automatic substitutions and captain fallback.
 
-Challenge the role estimates:
+Gvardiol’s GW6/GW7 minute estimates of 85.0/74.3 met 24/29; Schade played 51/45/61/83 across GW6–9. Challenge season-average minutes and projection-based minimum-minute floors against recent starts, workload and dated role evidence. De Cuyper’s attacking position/set pieces remain unverified. Hughes, Kusi-Asare and Dubravka provide little projected cover.
 
-- Gvardiol’s GW6/GW7 forecasts of 85.0/74.3 minutes met 24/29. Maresca attributed his GW10 withdrawal to injury; current recovery remains unverified. [Reported manager comments](https://www.nbcsports.com/soccer/news/whats-wrong-man-citys-defense-enzo-maresca-reaction-after-loss-at-forest)
-- Schade’s settled GW6–9 minutes were 51/45/61/83, supporting variable playing time.
-- De Cuyper’s attacking position and set-piece share need dated evidence.
-- Hughes, Kusi-Asare and Dubravka offer little projected cover.
+The saved GW10–14 route is internally reachable at frozen prices, with banks **£0.0/0.0/0.6/0.0/0.0m**, no hits and next-week transfers **1/1/1/1/2**. Its opening purchase is unconfirmed. Rebuild a fresh five-to-six-week route; confidence must inherit current uncertainty as well as decay with distance.
 
-The saved five-week route assumes Van Hecke → Manzambi → Muharemović → Verbruggen → hold. Banks £0.0/0.0/0.6/0.0/0.0m and next-week transfers 1/1/1/1/2 are internally consistent at frozen prices. Its opening purchase is unconfirmed. Rebuild a fresh five-to-six-week route; confidence should inherit ownership/injury uncertainty as well as decay with distance. Reuse immediate captain eligibility filters in `_project_week`.
+The Scout currently narrowly prefers Isak over Haaland for captaincy. That is **editorial opinion**, not a selection for this unknown current squad. [Current captain assessment](https://www.premierleague.com/en/news/4777856)
 
-**Chip assessment — every window remains conditional**
+**Chip assessment — all windows conditional**
 
-| First-half chip | Saved primary / backup | Audit assessment |
+| First-half chip | Saved primary / backup | Assessment |
 |---|---|---|
-| Wildcard | Unassigned / none | Repair omission; historical +39.24 uplift and reported +19.9 route advantage warrant comparison, not automatic activation. |
-| Free Hit | GW18 / GW17 | +8.13; assess earlier opportunities without automatically excluding ordinary single weeks. |
-| Bench Boost | GW13 / GW15 | +6.10; weak reserves undermine value. Reprice after any rebuild. |
-| Triple Captain | GW16 / GW11 | Haaland +9.97; refresh fitness/workload. GW11 backup has no current shortlist. |
+| Wildcard | Unassigned / none | Repair omission; historical +39.24 uplift and reported +19.9 route advantage warrant renewed comparison. |
+| Free Hit | GW18 / GW17 | Stale +8.13 estimate; compare earlier single-week opportunities too. |
+| Bench Boost | GW13 / GW15 | Primary is today; stale +6.10 relies on an unconfirmed route and weak reserves. |
+| Triple Captain | GW16 / GW11 | Haaland +9.97 is stale; backup has passed and needs replacement. |
 
-Assigned primary/backup slots do not collide, but adding a Wildcard requires joint reassessment. Backups are alternatives, not additional reservations. Avoid comparing Wildcard’s multiweek uplift directly with single-week chip gains.
+Assigned slots do not overlap, but introducing a Wildcard requires joint reassignment. Backups are alternatives. Compare chip routes on common horizons; multiweek Wildcard uplift is not directly comparable with single-week chip gains.
 
-All four second-half chips are recorded available, with no primary or backup windows supplied. Leave them unassigned pending confirmed usage and fixtures. First-half chips expire at GW19 and cannot carry over. Haaland’s GW16 home fixture against Hull supports considering that window; superiority remains a strategic judgment. [Official chip guidance](https://www.premierleague.com/en/news/4679879/whats-happening-with-fpl-chips-in-202627)
+Recent Scout guidance discusses earlier Free Hit opportunities and a GW16 Wildcard fixture swing; these are strategic opinions supporting reassessment, not chip activation. [Current chip analysis](https://www.premierleague.com/en/news/4362085/how-and-when-to-use-your-fpl-chips)
 
-Official restrictions include one chip per week; no consecutive Free Hits; Wildcard/Free Hit unavailable in the manager’s opening week and irreversible once confirmed; Bench Boost/Triple Captain cancellable before deadline; saved transfers retained through Wildcard/Free Hit. Enforce these against confirmed manager history. [Official restrictions](https://www.premierleague.com/en/news/4661029)
+All four second-half chips are recorded available but have **no primary or backup windows**. Availability needs confirmation. First-half chips expire at the **GW19 deadline** and cannot carry over. [Official chip guidance](https://www.premierleague.com/en/news/4679879/whats-happening-with-fpl-chips-in-202627)
 
-The official chip article still lists 2 January 13:30 for expiry, while revised fixtures begin GW19 on 1 January at 20:00 GMT. Applying the 90-minute rule implies **1 January 18:30**, an inference requiring Python’s live deadline verification. [Revised fixtures](https://www.premierleague.com/en/news/4713230/seven-boxing-day-matches-confirmed-as-festive-fixtures-are-released)
+Enforce one chip per week; no consecutive Free Hits; Wildcard/Free Hit unavailable in the manager’s opening week and irreversible after confirmation; Bench Boost/Triple Captain cancellable before deadline; saved transfers retained through Wildcard/Free Hit. The code does not retain sufficient confirmed history to enforce every restriction. [Official restrictions](https://www.premierleague.com/en/news/4661029)
 
-The scheduler’s 17 November refresh schedules **21 November 09:00 UTC**, consistent with the supplied 11:00 deadline and official 12:30 kickoff. Effective `[120]` offsets and disabled API review match deployment authorization. Python remains the sole production runner. [Official November schedule](https://www.premierleague.com/en/news/4725574/fixture-amendments-for-premier-league-matches-in-november)
+Official rules still print 2 January 13:30 expiry, while revised fixtures start on 1 January at 20:00 GMT. Applying the 90-minute rule implies **1 January 18:30 UTC**, an inference requiring Python’s live deadline verification. [Revised fixtures](https://www.premierleague.com/en/news/4675097/all-380-fixtures-for-202627-premier-league-season)
+
+**Delivery assessment**
+
+The retained tail contains one GW9 send, one GW10 send and a subsequent GW10 dry run; no Telegram failure appears. Codex errors are research failures. The previous report’s duplicate-GW9 concern remains unverified because the log is truncated. Obtain complete invocation/state records and delivery receipts; review crash-after-send recovery. The supplied evidence cannot establish delivery success or failure after GW10.
