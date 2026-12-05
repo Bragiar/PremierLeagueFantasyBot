@@ -1,5 +1,151 @@
 {
   "forecasts": {
+    "13": {
+      "captain": "Wirtz",
+      "event_id": 13,
+      "event_name": "Gameweek 13",
+      "points_hit": 0,
+      "projections": [
+        {
+          "expected_minutes": 88.0,
+          "expected_points": 4.6,
+          "player": "Gabriel",
+          "player_id": 4,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 84.5,
+          "expected_points": 5.82,
+          "player": "Tavernier",
+          "player_id": 68,
+          "role": "transfer candidate"
+        },
+        {
+          "expected_minutes": 83.8,
+          "expected_points": 5.76,
+          "player": "Evanilson",
+          "player_id": 79,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 85.9,
+          "expected_points": 5.14,
+          "player": "Ajer",
+          "player_id": 87,
+          "role": "transfer candidate"
+        },
+        {
+          "expected_minutes": 67.6,
+          "expected_points": 3.0,
+          "player": "Schade",
+          "player_id": 94,
+          "role": "bench"
+        },
+        {
+          "expected_minutes": 86.7,
+          "expected_points": 6.98,
+          "player": "Van Hecke",
+          "player_id": 112,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 83.5,
+          "expected_points": 4.18,
+          "player": "De Cuyper",
+          "player_id": 115,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 86.5,
+          "expected_points": 5.05,
+          "player": "Groß",
+          "player_id": 124,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 6.7,
+          "expected_points": 0.09,
+          "player": "Hughes",
+          "player_id": 212,
+          "role": "bench"
+        },
+        {
+          "expected_minutes": 4.7,
+          "expected_points": 0.17,
+          "player": "Kusi-Asare",
+          "player_id": 272,
+          "role": "bench"
+        },
+        {
+          "expected_minutes": 83.5,
+          "expected_points": 4.77,
+          "player": "Ajayi",
+          "player_id": 279,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 86.3,
+          "expected_points": 4.22,
+          "player": "Muharemović",
+          "player_id": 334,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 82.1,
+          "expected_points": 9.33,
+          "player": "Wirtz",
+          "player_id": 366,
+          "role": "captain"
+        },
+        {
+          "expected_minutes": 66.0,
+          "expected_points": 3.58,
+          "player": "Gvardiol",
+          "player_id": 391,
+          "role": "transfer candidate"
+        },
+        {
+          "expected_minutes": 88.8,
+          "expected_points": 7.2,
+          "player": "Haaland",
+          "player_id": 411,
+          "role": "vice-captain"
+        },
+        {
+          "expected_minutes": 81.4,
+          "expected_points": 6.47,
+          "player": "B.Fernandes",
+          "player_id": 426,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 79.0,
+          "expected_points": 3.92,
+          "player": "Mbeumo",
+          "player_id": 427,
+          "role": "transfer candidate"
+        },
+        {
+          "expected_minutes": 4.9,
+          "expected_points": 0.27,
+          "player": "Dubravka",
+          "player_id": 497,
+          "role": "reserve goalkeeper"
+        },
+        {
+          "expected_minutes": 86.2,
+          "expected_points": 5.32,
+          "player": "Tzolakis",
+          "player_id": 572,
+          "role": "starter"
+        }
+      ],
+      "recorded_at": "2026-12-01T17:36:56.874284+00:00",
+      "risk_mode": "balanced",
+      "selected_chip_id": "chip:none",
+      "selected_option_id": "transfers:427:366+391:334",
+      "vice_captain": "Haaland"
+    },
     "2": {
       "captain": "B.Fernandes",
       "event_id": 2,
@@ -37,7 +183,7 @@
         {
           "expected_minutes": 76.9,
           "expected_points": 4.71,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "vice-captain"
         },
@@ -137,7 +283,7 @@
       "risk_mode": "balanced",
       "selected_chip_id": "chip:none",
       "selected_option_id": "hold",
-      "vice_captain": "Jo\u00e3o Pedro"
+      "vice_captain": "João Pedro"
     },
     "3": {
       "captain": "B.Fernandes",
@@ -176,7 +322,7 @@
         {
           "expected_minutes": 80.5,
           "expected_points": 8.57,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "starter"
         },
@@ -322,7 +468,7 @@
         {
           "expected_minutes": 84.1,
           "expected_points": 8.84,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "vice-captain"
         },
@@ -413,7 +559,7 @@
         {
           "expected_minutes": 53.0,
           "expected_points": 4.93,
-          "player": "Yalcouy\u00e9",
+          "player": "Yalcouyé",
           "player_id": 605,
           "role": "transfer candidate"
         }
@@ -422,7 +568,7 @@
       "risk_mode": "balanced",
       "selected_chip_id": "chip:none",
       "selected_option_id": "hold",
-      "vice_captain": "Jo\u00e3o Pedro"
+      "vice_captain": "João Pedro"
     },
     "5": {
       "captain": "Haaland",
@@ -475,7 +621,7 @@
         {
           "expected_minutes": 87.2,
           "expected_points": 6.95,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "starter"
         },
@@ -635,7 +781,7 @@
         {
           "expected_minutes": 86.9,
           "expected_points": 8.69,
-          "player": "Gro\u00df",
+          "player": "Groß",
           "player_id": 124,
           "role": "transfer candidate"
         },
@@ -751,67 +897,81 @@
       "selected_option_id": "transfer:557:94",
       "vice_captain": "Schade"
     },
-    "7": {
+    "8": {
       "captain": "Haaland",
-      "event_id": 7,
-      "event_name": "Gameweek 7",
+      "event_id": 8,
+      "event_name": "Gameweek 8",
       "points_hit": 0,
       "projections": [
         {
           "expected_minutes": 87.8,
-          "expected_points": 4.79,
+          "expected_points": 6.08,
           "player": "Gabriel",
           "player_id": 4,
           "role": "starter"
         },
         {
-          "expected_minutes": 83.3,
-          "expected_points": 5.67,
+          "expected_minutes": 84.0,
+          "expected_points": 6.67,
           "player": "Calafiori",
           "player_id": 8,
           "role": "starter"
         },
         {
-          "expected_minutes": 61.9,
-          "expected_points": 2.9,
+          "expected_minutes": 81.9,
+          "expected_points": 4.66,
+          "player": "Tavernier",
+          "player_id": 68,
+          "role": "transfer candidate"
+        },
+        {
+          "expected_minutes": 83.3,
+          "expected_points": 5.78,
+          "player": "Evanilson",
+          "player_id": 79,
+          "role": "starter"
+        },
+        {
+          "expected_minutes": 75.3,
+          "expected_points": 4.64,
           "player": "Schade",
           "player_id": 94,
           "role": "starter"
         },
         {
-          "expected_minutes": 82.1,
-          "expected_points": 8.54,
+          "expected_minutes": 82.8,
+          "expected_points": 6.86,
           "player": "De Cuyper",
           "player_id": 115,
           "role": "transfer candidate"
         },
         {
-          "expected_minutes": 87.2,
-          "expected_points": 8.68,
-          "player": "Gro\u00df",
+          "expected_minutes": 85.6,
+          "expected_points": 5.24,
+          "player": "Groß",
           "player_id": 124,
-          "role": "vice-captain"
+          "role": "starter"
         },
         {
-          "expected_minutes": 72.2,
-          "expected_points": 3.12,
+          "expected_minutes": 84.2,
+          "expected_points": 4.5,
+          "player": "Gomez",
+          "player_id": 127,
+          "role": "transfer candidate"
+        },
+        {
+          "expected_minutes": 74.2,
+          "expected_points": 4.29,
           "player": "van Ewijk",
           "player_id": 175,
           "role": "starter"
         },
         {
-          "expected_minutes": 7.6,
-          "expected_points": 0.11,
+          "expected_minutes": 7.9,
+          "expected_points": 0.2,
           "player": "Hughes",
           "player_id": 212,
           "role": "bench"
-        },
-        {
-          "expected_minutes": 86.7,
-          "expected_points": 5.5,
-          "player": "Dewsbury-Hall",
-          "player_id": 236,
-          "role": "transfer candidate"
         },
         {
           "expected_minutes": 4.7,
@@ -821,74 +981,67 @@
           "role": "bench"
         },
         {
-          "expected_minutes": 83.3,
-          "expected_points": 3.19,
+          "expected_minutes": 83.7,
+          "expected_points": 3.33,
           "player": "Ajayi",
           "player_id": 279,
-          "role": "starter"
-        },
-        {
-          "expected_minutes": 83.7,
-          "expected_points": 2.82,
-          "player": "Calvert-Lewin",
-          "player_id": 346,
           "role": "bench"
         },
         {
-          "expected_minutes": 18.1,
-          "expected_points": 0.26,
-          "player": "Szoboszlai",
-          "player_id": 368,
+          "expected_minutes": 42.1,
+          "expected_points": 1.88,
+          "player": "Calvert-Lewin",
+          "player_id": 346,
           "role": "transfer candidate"
         },
         {
-          "expected_minutes": 74.3,
-          "expected_points": 6.17,
+          "expected_minutes": 66.9,
+          "expected_points": 4.24,
           "player": "Gvardiol",
           "player_id": 391,
           "role": "starter"
         },
         {
-          "expected_minutes": 88.3,
-          "expected_points": 9.26,
+          "expected_minutes": 88.4,
+          "expected_points": 9.65,
           "player": "Haaland",
           "player_id": 411,
           "role": "captain"
         },
         {
-          "expected_minutes": 88.4,
-          "expected_points": 5.78,
+          "expected_minutes": 88.3,
+          "expected_points": 5.29,
           "player": "B.Fernandes",
           "player_id": 426,
           "role": "starter"
         },
         {
-          "expected_minutes": 87.5,
-          "expected_points": 5.91,
+          "expected_minutes": 87.6,
+          "expected_points": 7.13,
           "player": "Mbeumo",
           "player_id": 427,
-          "role": "starter"
+          "role": "vice-captain"
         },
         {
           "expected_minutes": 4.9,
-          "expected_points": 0.28,
+          "expected_points": 0.06,
           "player": "Dubravka",
           "player_id": 497,
           "role": "reserve goalkeeper"
         },
         {
           "expected_minutes": 86.2,
-          "expected_points": 4.6,
+          "expected_points": 4.1,
           "player": "Tzolakis",
           "player_id": 572,
           "role": "starter"
         }
       ],
-      "recorded_at": "2026-10-17T09:41:58.531697+00:00",
+      "recorded_at": "2026-10-23T15:50:57.245656+00:00",
       "risk_mode": "balanced",
       "selected_chip_id": "chip:none",
-      "selected_option_id": "transfer:368:124",
-      "vice_captain": "Gro\u00df"
+      "selected_option_id": "transfer:346:79",
+      "vice_captain": "Mbeumo"
     }
   },
   "schema_version": 1,
@@ -953,7 +1106,7 @@
           "actual_points": 9.0,
           "expected_minutes": 76.9,
           "expected_points": 4.71,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "vice-captain"
         },
@@ -1166,7 +1319,7 @@
           "actual_points": 1.0,
           "expected_minutes": 80.5,
           "expected_points": 8.57,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "starter"
         },
@@ -1390,7 +1543,7 @@
           "actual_points": 12.0,
           "expected_minutes": 84.1,
           "expected_points": 8.84,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "vice-captain"
         },
@@ -1533,7 +1686,7 @@
           "actual_points": 8.0,
           "expected_minutes": 53.0,
           "expected_points": 4.93,
-          "player": "Yalcouy\u00e9",
+          "player": "Yalcouyé",
           "player_id": 605,
           "role": "transfer candidate"
         }
@@ -1625,7 +1778,7 @@
           "actual_points": 0.0,
           "expected_minutes": 87.2,
           "expected_points": 6.95,
-          "player": "Jo\u00e3o Pedro",
+          "player": "João Pedro",
           "player_id": 165,
           "role": "starter"
         },
@@ -1871,7 +2024,7 @@
           "actual_points": 6.0,
           "expected_minutes": 86.9,
           "expected_points": 8.69,
-          "player": "Gro\u00df",
+          "player": "Groß",
           "player_id": 124,
           "role": "transfer candidate"
         },
@@ -2045,6 +2198,230 @@
       "points_mae": 2.581,
       "selected_chip_id": "chip:none",
       "selected_option_id": "transfer:557:94"
+    },
+    "8": {
+      "actual_team_points": 50.0,
+      "captain": "Haaland",
+      "event_id": 8,
+      "expected_starter_hit_rate": 0.867,
+      "expected_team_points": 72.76,
+      "forecast_recorded_at": "2026-10-23T15:50:57.245656+00:00",
+      "minutes_mae": 15.968,
+      "players": [
+        {
+          "absolute_minutes_error": 2.2,
+          "absolute_points_error": 10.92,
+          "actual_minutes": 90.0,
+          "actual_points": 17.0,
+          "expected_minutes": 87.8,
+          "expected_points": 6.08,
+          "player": "Gabriel",
+          "player_id": 4,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 62.0,
+          "absolute_points_error": 5.67,
+          "actual_minutes": 22.0,
+          "actual_points": 1.0,
+          "expected_minutes": 84.0,
+          "expected_points": 6.67,
+          "player": "Calafiori",
+          "player_id": 8,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 4.1,
+          "absolute_points_error": 5.34,
+          "actual_minutes": 86.0,
+          "actual_points": 10.0,
+          "expected_minutes": 81.9,
+          "expected_points": 4.66,
+          "player": "Tavernier",
+          "player_id": 68,
+          "role": "transfer candidate"
+        },
+        {
+          "absolute_minutes_error": 2.7,
+          "absolute_points_error": 0.22,
+          "actual_minutes": 86.0,
+          "actual_points": 6.0,
+          "expected_minutes": 83.3,
+          "expected_points": 5.78,
+          "player": "Evanilson",
+          "player_id": 79,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 14.3,
+          "absolute_points_error": 2.64,
+          "actual_minutes": 61.0,
+          "actual_points": 2.0,
+          "expected_minutes": 75.3,
+          "expected_points": 4.64,
+          "player": "Schade",
+          "player_id": 94,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 7.2,
+          "absolute_points_error": 5.86,
+          "actual_minutes": 90.0,
+          "actual_points": 1.0,
+          "expected_minutes": 82.8,
+          "expected_points": 6.86,
+          "player": "De Cuyper",
+          "player_id": 115,
+          "role": "transfer candidate"
+        },
+        {
+          "absolute_minutes_error": 4.4,
+          "absolute_points_error": 5.24,
+          "actual_minutes": 90.0,
+          "actual_points": 0.0,
+          "expected_minutes": 85.6,
+          "expected_points": 5.24,
+          "player": "Groß",
+          "player_id": 124,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 5.8,
+          "absolute_points_error": 2.5,
+          "actual_minutes": 90.0,
+          "actual_points": 2.0,
+          "expected_minutes": 84.2,
+          "expected_points": 4.5,
+          "player": "Gomez",
+          "player_id": 127,
+          "role": "transfer candidate"
+        },
+        {
+          "absolute_minutes_error": 15.8,
+          "absolute_points_error": 2.29,
+          "actual_minutes": 90.0,
+          "actual_points": 2.0,
+          "expected_minutes": 74.2,
+          "expected_points": 4.29,
+          "player": "van Ewijk",
+          "player_id": 175,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 7.9,
+          "absolute_points_error": 0.2,
+          "actual_minutes": 0.0,
+          "actual_points": 0.0,
+          "expected_minutes": 7.9,
+          "expected_points": 0.2,
+          "player": "Hughes",
+          "player_id": 212,
+          "role": "bench"
+        },
+        {
+          "absolute_minutes_error": 4.7,
+          "absolute_points_error": 0.27,
+          "actual_minutes": 0.0,
+          "actual_points": 0.0,
+          "expected_minutes": 4.7,
+          "expected_points": 0.27,
+          "player": "Kusi-Asare",
+          "player_id": 272,
+          "role": "bench"
+        },
+        {
+          "absolute_minutes_error": 6.3,
+          "absolute_points_error": 0.67,
+          "actual_minutes": 90.0,
+          "actual_points": 4.0,
+          "expected_minutes": 83.7,
+          "expected_points": 3.33,
+          "player": "Ajayi",
+          "player_id": 279,
+          "role": "bench"
+        },
+        {
+          "absolute_minutes_error": 41.9,
+          "absolute_points_error": 0.12,
+          "actual_minutes": 84.0,
+          "actual_points": 2.0,
+          "expected_minutes": 42.1,
+          "expected_points": 1.88,
+          "player": "Calvert-Lewin",
+          "player_id": 346,
+          "role": "transfer candidate"
+        },
+        {
+          "absolute_minutes_error": 23.1,
+          "absolute_points_error": 3.24,
+          "actual_minutes": 90.0,
+          "actual_points": 1.0,
+          "expected_minutes": 66.9,
+          "expected_points": 4.24,
+          "player": "Gvardiol",
+          "player_id": 391,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 1.6,
+          "absolute_points_error": 1.65,
+          "actual_minutes": 90.0,
+          "actual_points": 8.0,
+          "expected_minutes": 88.4,
+          "expected_points": 9.65,
+          "player": "Haaland",
+          "player_id": 411,
+          "role": "captain"
+        },
+        {
+          "absolute_minutes_error": 88.3,
+          "absolute_points_error": 5.29,
+          "actual_minutes": 0.0,
+          "actual_points": 0.0,
+          "expected_minutes": 88.3,
+          "expected_points": 5.29,
+          "player": "B.Fernandes",
+          "player_id": 426,
+          "role": "starter"
+        },
+        {
+          "absolute_minutes_error": 2.4,
+          "absolute_points_error": 5.13,
+          "actual_minutes": 90.0,
+          "actual_points": 2.0,
+          "expected_minutes": 87.6,
+          "expected_points": 7.13,
+          "player": "Mbeumo",
+          "player_id": 427,
+          "role": "vice-captain"
+        },
+        {
+          "absolute_minutes_error": 4.9,
+          "absolute_points_error": 0.06,
+          "actual_minutes": 0.0,
+          "actual_points": 0.0,
+          "expected_minutes": 4.9,
+          "expected_points": 0.06,
+          "player": "Dubravka",
+          "player_id": 497,
+          "role": "reserve goalkeeper"
+        },
+        {
+          "absolute_minutes_error": 3.8,
+          "absolute_points_error": 1.1,
+          "actual_minutes": 90.0,
+          "actual_points": 3.0,
+          "expected_minutes": 86.2,
+          "expected_points": 4.1,
+          "player": "Tzolakis",
+          "player_id": 572,
+          "role": "starter"
+        }
+      ],
+      "points_hit": 0,
+      "points_mae": 3.074,
+      "selected_chip_id": "chip:none",
+      "selected_option_id": "transfer:346:79"
     }
   }
 }

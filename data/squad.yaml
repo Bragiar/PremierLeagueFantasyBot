@@ -1,13 +1,14 @@
-# Reconciled with user screenshot and confirmed bank/free transfers on 2026-10-17.
-# Schade purchase price confirmed from public GW6 transfer ledger; unchanged
-# purchase prices retained from the previous squad record.
+# Reconciled from the official FPL transfer ledger through GW10 and the user's
+# GW13 squad screenshot. Purchase prices for new buys use the official ledger;
+# unchanged prices are retained from the prior confirmed squad. Current GW13
+# captaincy is not visible; captain/vice below are from the latest completed GW12 picks.
 # Never place FPL credentials or tokens in this file.
 fpl_entry_id: 8825888
-last_confirmed_at: "2026-10-17"
-bank: 0.1
-free_transfers: 1
-captain: B.Fernandes
-vice_captain: Haaland
+last_confirmed_at: "2026-12-01T18:24:00+01:00"
+bank: 0.0
+free_transfers: 3
+captain: Haaland
+vice_captain: Gabriel
 chips:
   first_half:
     wildcard: available
@@ -23,15 +24,15 @@ squad:
   - {element_id: 572, name: Tzolakis, position: GK, purchase_price: 4.6}
   - {element_id: 497, name: Dubravka, position: GK, purchase_price: 4.0}
   - {element_id: 4, name: Gabriel, position: DEF, purchase_price: 8.0}
-  - {element_id: 8, name: Calafiori, position: DEF, purchase_price: 5.5}
-  - {element_id: 175, name: van Ewijk, position: DEF, purchase_price: 4.0}
+  - {element_id: 115, name: De Cuyper, position: DEF, purchase_price: 5.3}
+  - {element_id: 112, name: Van Hecke, position: DEF, purchase_price: 5.0}
   - {element_id: 279, name: Ajayi, position: DEF, purchase_price: 4.2}
   - {element_id: 391, name: Gvardiol, position: DEF, purchase_price: 5.7}
   - {element_id: 212, name: Hughes, position: MID, purchase_price: 4.5}
-  - {element_id: 368, name: Szoboszlai, position: MID, purchase_price: 7.0}
+  - {element_id: 124, name: Groß, position: MID, purchase_price: 6.1}
   - {element_id: 426, name: B.Fernandes, position: MID, purchase_price: 12.0}
   - {element_id: 427, name: Mbeumo, position: MID, purchase_price: 8.0}
   - {element_id: 94, name: Schade, position: MID, purchase_price: 6.2}
-  - {element_id: 346, name: Calvert-Lewin, position: FWD, purchase_price: 6.0}
+  - {element_id: 79, name: Evanilson, position: FWD, purchase_price: 6.1}
   - {element_id: 272, name: Kusi-Asare, position: FWD, purchase_price: 4.5}
   - {element_id: 411, name: Haaland, position: FWD, purchase_price: 15.5}

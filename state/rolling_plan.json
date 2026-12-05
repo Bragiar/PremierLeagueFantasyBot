@@ -1,6 +1,10 @@
 {
   "changes": [
-    "No material transfer, captain or chip-window changes since the saved plan."
+    "Advanced the rolling plan from GW8 to GW13.",
+    "Wildcard target changed: Unassigned → GW17.",
+    "Free Hit target changed: GW19 → GW18.",
+    "Bench Boost target changed: GW11 → GW19.",
+    "Triple Captain target changed: GW16 → GW14."
   ],
   "chip_targets": [
     {
@@ -9,251 +13,243 @@
       "chip": "Wildcard",
       "chip_id": "chip:wildcard",
       "confidence": "Low",
-      "primary_event_id": null,
-      "primary_event_name": "Unassigned",
-      "projected_uplift": 0.0,
-      "rationale": "No credible current window; reassess after the next deadline.",
+      "primary_event_id": 17,
+      "primary_event_name": "Gameweek 17",
+      "projected_uplift": 7.670125291026864,
+      "rationale": "Permanent optimized squad across the next 5 Gameweeks.",
       "target_player": null
     },
     {
-      "backup_event_id": 17,
-      "backup_event_name": "Gameweek 17",
+      "backup_event_id": null,
+      "backup_event_name": "None",
       "chip": "Free Hit",
       "chip_id": "chip:free_hit",
       "confidence": "Low",
       "primary_event_id": 18,
       "primary_event_name": "Gameweek 18",
-      "projected_uplift": 7.23458167820354,
+      "projected_uplift": 6.211037114794308,
       "rationale": "One-Gameweek optimized squad compared with the planned route squad.",
       "target_player": null
     },
     {
-      "backup_event_id": 12,
-      "backup_event_name": "Gameweek 12",
+      "backup_event_id": 15,
+      "backup_event_name": "Gameweek 15",
       "chip": "Bench Boost",
       "chip_id": "chip:bench_boost",
       "confidence": "Low",
-      "primary_event_id": 11,
-      "primary_event_name": "Gameweek 11",
-      "projected_uplift": 7.446152808086261,
+      "primary_event_id": 19,
+      "primary_event_name": "Gameweek 19",
+      "projected_uplift": 3.0418005599341567,
       "rationale": "Projected points from the four substitutes in the route squad.",
       "target_player": null
     },
     {
-      "backup_event_id": 19,
-      "backup_event_name": "Gameweek 19",
+      "backup_event_id": 16,
+      "backup_event_name": "Gameweek 16",
       "chip": "Triple Captain",
       "chip_id": "chip:triple_captain",
-      "confidence": "Low",
-      "primary_event_id": 16,
-      "primary_event_name": "Gameweek 16",
-      "projected_uplift": 10.005069176906114,
-      "rationale": "One extra copy of Haaland's captain projection in a home fixture against a promoted club.",
-      "target_player": "Haaland"
+      "confidence": "Medium",
+      "primary_event_id": 14,
+      "primary_event_name": "Gameweek 14",
+      "projected_uplift": 8.204986464646465,
+      "rationale": "One extra copy of B.Fernandes's captain projection in a home fixture against a promoted club.",
+      "target_player": "B.Fernandes"
     }
   ],
   "gameweeks": [
     {
-      "action": "Szoboszlai → Groß",
-      "bank_after": 0.8,
+      "action": "Mbeumo → Wirtz, Gvardiol → Muharemović",
+      "bank_after": 0.3,
       "bench": [
-        "Calvert-Lewin",
+        "Schade",
         "Kusi-Asare",
         "Hughes"
       ],
-      "captain": "Haaland",
+      "captain": "Wirtz",
       "chip": "None",
-      "confidence": "Medium",
-      "event_id": 7,
-      "event_name": "Gameweek 7",
-      "free_transfers_after": 1,
-      "free_transfers_before": 1,
+      "confidence": "High",
+      "event_id": 13,
+      "event_name": "Gameweek 13",
+      "free_transfers_after": 2,
+      "free_transfers_before": 3,
       "points_hit": 0,
-      "projected_score": 69.34,
+      "projected_score": 73.22,
       "rationale": "Current reviewed action; later weeks are optimized from this legal state.",
       "reserve_goalkeeper": "Dubravka",
       "starting_xi": [
         "Tzolakis",
-        "Gvardiol",
-        "Calafiori",
-        "Gabriel",
+        "Van Hecke",
         "Ajayi",
-        "van Ewijk",
-        "Groß",
-        "Mbeumo",
+        "Gabriel",
+        "Muharemović",
+        "De Cuyper",
+        "Wirtz",
         "B.Fernandes",
-        "Schade",
-        "Haaland"
+        "Groß",
+        "Haaland",
+        "Evanilson"
       ],
       "transfers": [
         {
-          "player_in": "Groß",
-          "player_in_id": 124,
-          "player_out": "Szoboszlai",
-          "player_out_id": 368
+          "player_in": "Wirtz",
+          "player_in_id": 366,
+          "player_out": "Mbeumo",
+          "player_out_id": 427
+        },
+        {
+          "player_in": "Muharemović",
+          "player_in_id": 334,
+          "player_out": "Gvardiol",
+          "player_out_id": 391
         }
       ]
     },
     {
-      "action": "Ajayi → Dasilva",
-      "bank_after": 1.0,
+      "action": "Tzolakis → Verbruggen",
+      "bank_after": 0.1,
       "bench": [
-        "van Ewijk",
+        "Ajayi",
         "Hughes",
         "Kusi-Asare"
       ],
-      "captain": "Haaland",
+      "captain": "B.Fernandes",
       "chip": "None",
       "confidence": "Medium",
-      "event_id": 8,
-      "event_name": "Gameweek 8",
-      "free_transfers_after": 1,
-      "free_transfers_before": 1,
+      "event_id": 14,
+      "event_name": "Gameweek 14",
+      "free_transfers_after": 2,
+      "free_transfers_before": 2,
       "points_hit": 0,
-      "projected_score": 69.28,
-      "rationale": "Conditional route: the moves improve remaining-horizon player ratings by 4.3.",
+      "projected_score": 72.66,
+      "rationale": "Conditional route: the moves improve remaining-horizon player ratings by 5.6.",
       "reserve_goalkeeper": "Dubravka",
-      "starting_xi": [
-        "Tzolakis",
-        "Gabriel",
-        "Calafiori",
-        "Gvardiol",
-        "Dasilva",
-        "B.Fernandes",
-        "Mbeumo",
-        "Groß",
-        "Schade",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "transfers": [
-        {
-          "player_in": "Dasilva",
-          "player_in_id": 176,
-          "player_out": "Ajayi",
-          "player_out_id": 279
-        }
-      ]
-    },
-    {
-      "action": "Schade → Dewsbury-Hall",
-      "bank_after": 0.6,
-      "bench": [
-        "van Ewijk",
-        "Hughes",
-        "Kusi-Asare"
-      ],
-      "captain": "Haaland",
-      "chip": "None",
-      "confidence": "Medium",
-      "event_id": 9,
-      "event_name": "Gameweek 9",
-      "free_transfers_after": 1,
-      "free_transfers_before": 1,
-      "points_hit": 0,
-      "projected_score": 65.0,
-      "rationale": "Conditional route: the moves improve remaining-horizon player ratings by 7.2.",
-      "reserve_goalkeeper": "Dubravka",
-      "starting_xi": [
-        "Tzolakis",
-        "Gvardiol",
-        "Gabriel",
-        "Calafiori",
-        "Dasilva",
-        "B.Fernandes",
-        "Dewsbury-Hall",
-        "Mbeumo",
-        "Groß",
-        "Haaland",
-        "Calvert-Lewin"
-      ],
-      "transfers": [
-        {
-          "player_in": "Dewsbury-Hall",
-          "player_in_id": 236,
-          "player_out": "Schade",
-          "player_out_id": 94
-        }
-      ]
-    },
-    {
-      "action": "Dubravka → Verbruggen",
-      "bank_after": 0.0,
-      "bench": [
-        "van Ewijk",
-        "Kusi-Asare",
-        "Hughes"
-      ],
-      "captain": "Haaland",
-      "chip": "None",
-      "confidence": "Low",
-      "event_id": 10,
-      "event_name": "Gameweek 10",
-      "free_transfers_after": 1,
-      "free_transfers_before": 1,
-      "points_hit": 0,
-      "projected_score": 73.65,
-      "rationale": "Conditional route: the moves improve remaining-horizon player ratings by 8.5.",
-      "reserve_goalkeeper": "Tzolakis",
       "starting_xi": [
         "Verbruggen",
         "Gabriel",
-        "Calafiori",
-        "Gvardiol",
-        "Dasilva",
+        "De Cuyper",
+        "Muharemović",
+        "Van Hecke",
         "B.Fernandes",
-        "Dewsbury-Hall",
-        "Mbeumo",
         "Groß",
+        "Wirtz",
+        "Schade",
         "Haaland",
-        "Calvert-Lewin"
+        "Evanilson"
       ],
       "transfers": [
         {
           "player_in": "Verbruggen",
           "player_in_id": 109,
-          "player_out": "Dubravka",
-          "player_out_id": 497
+          "player_out": "Tzolakis",
+          "player_out_id": 572
         }
       ]
     },
     {
       "action": "Roll / no transfer",
-      "bank_after": 0.0,
+      "bank_after": 0.1,
       "bench": [
-        "Calvert-Lewin",
+        "Evanilson",
+        "Hughes",
+        "Kusi-Asare"
+      ],
+      "captain": "B.Fernandes",
+      "chip": "None",
+      "confidence": "Medium",
+      "event_id": 15,
+      "event_name": "Gameweek 15",
+      "free_transfers_after": 3,
+      "free_transfers_before": 2,
+      "points_hit": 0,
+      "projected_score": 68.75,
+      "rationale": "Roll to preserve transfer flexibility.",
+      "reserve_goalkeeper": "Dubravka",
+      "starting_xi": [
+        "Verbruggen",
+        "Gabriel",
+        "Van Hecke",
+        "De Cuyper",
+        "Muharemović",
+        "Ajayi",
+        "B.Fernandes",
+        "Wirtz",
+        "Groß",
+        "Schade",
+        "Haaland"
+      ],
+      "transfers": []
+    },
+    {
+      "action": "Roll / no transfer",
+      "bank_after": 0.1,
+      "bench": [
+        "Ajayi",
         "Hughes",
         "Kusi-Asare"
       ],
       "captain": "Haaland",
       "chip": "None",
       "confidence": "Low",
-      "event_id": 11,
-      "event_name": "Gameweek 11",
-      "free_transfers_after": 2,
-      "free_transfers_before": 1,
+      "event_id": 16,
+      "event_name": "Gameweek 16",
+      "free_transfers_after": 4,
+      "free_transfers_before": 3,
       "points_hit": 0,
-      "projected_score": 73.06,
+      "projected_score": 74.04,
       "rationale": "Roll to preserve transfer flexibility.",
-      "reserve_goalkeeper": "Tzolakis",
+      "reserve_goalkeeper": "Dubravka",
       "starting_xi": [
         "Verbruggen",
         "Gabriel",
-        "Gvardiol",
-        "Calafiori",
-        "Dasilva",
-        "van Ewijk",
-        "B.Fernandes",
+        "De Cuyper",
+        "Muharemović",
+        "Van Hecke",
         "Groß",
-        "Dewsbury-Hall",
-        "Mbeumo",
-        "Haaland"
+        "Wirtz",
+        "B.Fernandes",
+        "Schade",
+        "Haaland",
+        "Evanilson"
+      ],
+      "transfers": []
+    },
+    {
+      "action": "Roll / no transfer",
+      "bank_after": 0.1,
+      "bench": [
+        "Ajayi",
+        "Hughes",
+        "Kusi-Asare"
+      ],
+      "captain": "Haaland",
+      "chip": "None",
+      "confidence": "Low",
+      "event_id": 17,
+      "event_name": "Gameweek 17",
+      "free_transfers_after": 5,
+      "free_transfers_before": 4,
+      "points_hit": 0,
+      "projected_score": 72.64,
+      "rationale": "Roll to preserve transfer flexibility.",
+      "reserve_goalkeeper": "Dubravka",
+      "starting_xi": [
+        "Verbruggen",
+        "Gabriel",
+        "De Cuyper",
+        "Van Hecke",
+        "Muharemović",
+        "B.Fernandes",
+        "Wirtz",
+        "Schade",
+        "Groß",
+        "Haaland",
+        "Evanilson"
       ],
       "transfers": []
     }
   ],
-  "generated_for_event": 7,
+  "generated_for_event": 13,
   "horizon": 5,
   "methodology": "Bounded rolling-horizon search using current prices and projections; future actions are provisional and recalculated every run.",
-  "total_projected_score": 350.33
+  "total_projected_score": 361.31
 }
