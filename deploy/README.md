@@ -1,9 +1,11 @@
 # Server deployment
 
-Production path: `/home/bragi/apps/fpl-bot` on `bragi@192.168.1.241`.
-This deployment is a Git checkout of `Bragiar/PremierLeagueFantasyBot`, independent
-of the old OpenClaw checkout. Code and the squad are updated with `git pull --ff-only`;
-there is no unattended code pull.
+Canonical code checkout: `/home/bragi/.openclaw/workspace/PremierLeagueFantasyBot`.
+The systemd services run directly from this checkout, so edits here are the code
+used by the bot; do not maintain a second production code checkout. The private
+server override remains at `/home/bragi/apps/fpl-bot/config/strategy.local.yaml`
+and is linked into this checkout as the ignored `config/strategy.local.yaml`.
+Persistent production state remains under `/home/bragi/apps/fpl-bot/.server/runtime`.
 Keep `data/squad.yaml` current after making FPL moves. Never commit credentials.
 
 The user systemd manager persists after logout (`Linger=yes`). A daily refresh at
@@ -29,7 +31,7 @@ notifications:
   tolerance_minutes: 40
 openai:
   enabled: false
-codex:
+  codex:
   enabled: true
   binary: /home/bragi/apps/fpl-tools/node_modules/.bin/codex
   model: gpt-6.1-sol
@@ -40,8 +42,9 @@ runtime:
 ```
 
 Live notification state, decision logs and generated plans live under
-`~/apps/fpl-bot/.server/runtime/{state,logs,outputs}`. Git pulls cannot overwrite them.
-The tracked state/output files are historical snapshots, not the live server state.
+`~/apps/fpl-bot/.server/runtime/{state,logs,outputs}`. The scheduler lock and status
+file live in the canonical checkout's ignored `.server/` directory. The tracked
+state/output files are historical snapshots, not the live server state.
 The scheduler strips API keys. Codex receives neither Telegram nor FPL credentials.
 Codex reuses the server's saved ChatGPT CLI login. Login expiry and subscription
 limits can interrupt research; the Python recommendation remains available.
@@ -58,8 +61,8 @@ Useful checks:
 systemctl --user list-timers 'fpl-*' --all
 systemctl --user status fpl-deadline.service fpl-refresh.service
 journalctl --user -u fpl-deadline.service -u fpl-refresh.service -n 60
-cat ~/apps/fpl-bot/.server/scheduler_status.json
-~/apps/fpl-bot/.venv/bin/python -m fpl_bot.server_scheduler --repo-root ~/apps/fpl-bot --inspect
+cat ~/.openclaw/workspace/PremierLeagueFantasyBot/.server/scheduler_status.json
+~/.openclaw/workspace/PremierLeagueFantasyBot/.venv/bin/python -m fpl_bot.server_scheduler --repo-root ~/.openclaw/workspace/PremierLeagueFantasyBot --inspect
 ```
 
 Stop delivery: `systemctl --user disable --now fpl-refresh.timer fpl-deadline.timer`.
@@ -69,19 +72,17 @@ overwrite server state with an older local copy during future deployments. Back 
 
 ## Updating from this computer
 
-Commit and push local changes, then run on the server:
-
-```sh
-cd ~/apps/fpl-bot
-git pull --ff-only
-.venv/bin/python -m pip install -e .
-systemctl --user start fpl-refresh.service
-```
+Edit the canonical workspace checkout above. Its virtual environment is installed
+editable from that same directory, and all three systemd service units point there.
+No second `git pull` or code copy is needed. After dependency changes, install them
+in that checkout's `.venv`; after changing scheduler code, follow the timer pause
+and active-service checks below, then reload/restart the units as needed.
 
 For changes to running scheduler code, first stop both timers and wait for any
 active deadline service to finish. Update the service definitions if changed,
 reload systemd, then restart `fpl-refresh.timer` and the refresh service. Never
-reset or delete `.server`, the private `.env`, or the server's ChatGPT login.
+reset or delete the external runtime directory, local strategy override, or the
+server's ChatGPT login.
 
 ## Weekly strategy audit
 

@@ -3,7 +3,8 @@
 Production cutover is complete.
 
 - Server: `bragi@192.168.1.241`, Debian 13, host `old-macbook-server`.
-- Deployment: `/home/bragi/apps/fpl-bot`; independent of the OpenClaw checkout.
+- Canonical code and deployment checkout: `/home/bragi/.openclaw/workspace/PremierLeagueFantasyBot`.
+- Private strategy override and persistent runtime data remain under `/home/bragi/apps/fpl-bot`.
 - Codex CLI 0.163.0 uses a direct ChatGPT device login completed by the user.
   No existing Codex login file was copied to the server. No OpenAI API key is used.
 - The server holds only the Telegram credentials needed by Python; both `getMe`

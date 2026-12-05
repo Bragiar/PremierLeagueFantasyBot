@@ -1,10 +1,11 @@
-# Reconciled from the official FPL transfer ledger through GW10 and the user's
-# GW13 squad screenshot. Purchase prices for new buys use the official ledger;
-# unchanged prices are retained from the prior confirmed squad. Current GW13
-# captaincy is not visible; captain/vice below are from the latest completed GW12 picks.
+# Reconciled from official FPL GW12 picks and transfer history on 2026-12-05.
+# GW13 used Free Hit; its transfer ledger is temporary, so the permanent squad
+# reverts to GW12. Saved free transfers are retained when using Free Hit.
+# Purchase prices for new buys use the official transfer ledger; unchanged
+# prices are retained from the prior confirmed squad. GW12 captaincy is historical.
 # Never place FPL credentials or tokens in this file.
 fpl_entry_id: 8825888
-last_confirmed_at: "2026-12-01T18:24:00+01:00"
+last_confirmed_at: "2026-12-05T10:33:24+01:00"
 bank: 0.0
 free_transfers: 3
 captain: Haaland
@@ -12,7 +13,7 @@ vice_captain: Gabriel
 chips:
   first_half:
     wildcard: available
-    free_hit: available
+    free_hit: used
     bench_boost: available
     triple_captain: available
   second_half:
